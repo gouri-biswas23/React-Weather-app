@@ -1,0 +1,9 @@
+.InfoBox{
+    text-align: center;
+}
+
+.InfoBox__card{
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+}
